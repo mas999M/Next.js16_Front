@@ -19,11 +19,131 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body
+    <head>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+        <style>
+
+        </style>
+    </head>
+    <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+    >
+
+    {children}
+
+    {/*<script>*/}
+    {/*    document.addEventListener('DOMContentLoaded', function() {*/}
+    {/*    // Enhanced mobile menu toggle with animation*/}
+    {/*    const mobileMenuButton = document.getElementById('mobile-menu-button');*/}
+    {/*    const mobileMenu = document.getElementById('mobile-menu');*/}
+
+    {/*    if (mobileMenuButton && mobileMenu) {*/}
+    {/*    mobileMenuButton.addEventListener('click', function() {*/}
+    {/*    const isExpanded = mobileMenu.classList.contains('open');*/}
+    {/*    if (isExpanded) {*/}
+    {/*    mobileMenu.classList.remove('open');*/}
+    {/*    setTimeout(() => {*/}
+    {/*    mobileMenu.classList.add('hidden');*/}
+    {/*}, 300); // Match this with the transition duration*/}
+    {/*} else {*/}
+    {/*    mobileMenu.classList.remove('hidden');*/}
+    {/*    // Trigger reflow to enable animation*/}
+    {/*    void mobileMenu.offsetHeight;*/}
+    {/*    mobileMenu.classList.add('open');*/}
+    {/*}*/}
+
+    {/*    // Toggle aria-expanded attribute*/}
+    {/*    const expanded = this.getAttribute('aria-expanded') === 'true';*/}
+    {/*    this.setAttribute('aria-expanded', !expanded);*/}
+
+    {/*    // Change icon*/}
+    {/*    const icon = this.querySelector('i');*/}
+    {/*    if (icon) {*/}
+    {/*    icon.classList.toggle('fa-bars');*/}
+    {/*    icon.classList.toggle('fa-times');*/}
+    {/*}*/}
+    {/*});*/}
+    {/*}*/}
+
+    {/*    // Improved dropdown handling*/}
+    {/*    const dropdowns = document.querySelectorAll('.dropdown');*/}
+
+    {/*    dropdowns.forEach(dropdown => {*/}
+    {/*    const button = dropdown.querySelector('button');*/}
+    {/*    const menu = dropdown.querySelector('.dropdown-menu');*/}
+
+    {/*    if (button && menu) {*/}
+    {/*    // Handle click*/}
+    {/*    button.addEventListener('click', (e) => {*/}
+    {/*    e.stopPropagation();*/}
+    {/*    const isOpen = !menu.classList.contains('opacity-0');*/}
+
+    {/*    // Close all other dropdowns first*/}
+    {/*    document.querySelectorAll('.dropdown-menu').forEach(m => {*/}
+    {/*    if (m !== menu) {*/}
+    {/*    m.classList.add('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*}*/}
+    {/*});*/}
+
+    {/*    // Toggle current dropdown*/}
+    {/*    if (isOpen) {*/}
+    {/*    menu.classList.add('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*} else {*/}
+    {/*    menu.classList.remove('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*}*/}
+    {/*});*/}
+
+    {/*    // Handle hover for desktop*/}
+    {/*    if (window.innerWidth > 768) {*/}
+    {/*    dropdown.addEventListener('mouseenter', () => {*/}
+    {/*    menu.classList.remove('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*});*/}
+
+    {/*    dropdown.addEventListener('mouseleave', () => {*/}
+    {/*    menu.classList.add('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*});*/}
+    {/*}*/}
+    {/*}*/}
+    {/*});*/}
+
+    {/*    // Close dropdowns when clicking outside*/}
+    {/*    document.addEventListener('click', function() {*/}
+    {/*    document.querySelectorAll('.dropdown-menu').forEach(menu => {*/}
+    {/*    menu.classList.add('opacity-0', 'invisible', '-translate-y-2');*/}
+    {/*});*/}
+    {/*});*/}
+
+    {/*    // Handle window resize*/}
+    {/*    window.addEventListener('resize', function() {*/}
+    {/*    if (window.innerWidth > 768 && mobileMenu) {*/}
+    {/*    mobileMenu.classList.remove('open');*/}
+    {/*    mobileMenu.classList.add('hidden');*/}
+    {/*    const menuButton = document.getElementById('mobile-menu-button');*/}
+    {/*    if (menuButton) {*/}
+    {/*    menuButton.setAttribute('aria-expanded', 'false');*/}
+    {/*    const icon = menuButton.querySelector('i');*/}
+    {/*    if (icon) {*/}
+    {/*    icon.classList.add('fa-bars');*/}
+    {/*    icon.classList.remove('fa-times');*/}
+    {/*}*/}
+    {/*}*/}
+    {/*}*/}
+    {/*});*/}
+
+    {/*    // Add active state to current page link (example)*/}
+    {/*    const currentPath = window.location.pathname.split('/').pop() || 'index.html';*/}
+    {/*    document.querySelectorAll('.nav-link').forEach(link => {*/}
+    {/*    const href = link.getAttribute('href');*/}
+    {/*    if (href && href.includes(currentPath)) {*/}
+    {/*    link.classList.add('text-blue-600', 'font-medium');*/}
+    {/*    link.classList.remove('text-gray-700');*/}
+    {/*}*/}
+    {/*});*/}
+    {/*});*/}
+    {/*</script>*/}
+    </body>
     </html>
   );
 }
