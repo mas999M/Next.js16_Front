@@ -35,6 +35,7 @@ export default function AllProduct()
 
     return(
         <>
+            hello world
             <div className={'container grid grid-cols-5  gap-8 mx-auto mt-5 max-w-6xl'}>
 
             {allProducts.map((product , index) => {
